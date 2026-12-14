@@ -1,0 +1,2 @@
+# Solar-Energy-Battery-Charging-Prediction-Energy-Optimization-
+This system, built upon Bi-LSTM-based architecture, is a solar battery management system predicting the battery State of Charge (SOC) using solar and environmental parameters. The rule-based constraint optimization plays an important role in computing usable energy and battery reserve safety, as well as predicting appliance working time.
